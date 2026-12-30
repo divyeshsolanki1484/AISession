@@ -41,4 +41,4 @@ Placeholders `{CUSTOM_ADDONS_PATH}`, `{COMMUNITY_PATH}`, `{ENTERPRISE_PATH}` and
 
 ## 5. Owner
 
-**UNKNOWN.** A person must be named before this overview is signed off.
+**Divyesh.** A person must be named before this overview is signed off.
